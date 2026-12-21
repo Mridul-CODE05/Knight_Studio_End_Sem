@@ -1,0 +1,376 @@
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth
+}
+
+.hero {
+    min-height: 330px;
+    padding: 32px 20px 42px
+}
+
+body {
+    margin: 0;
+    color: #333;
+    font-size: 14px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-top: 60px;
+}
+
+.topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 max(24px, 50% - 560px);
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.brand img {
+    width: 34px;
+    height: auto
+}
+
+.hero img {
+    height: 84px;
+}
+
+.topbar nav {
+    display: flex;
+    gap: 22px
+}
+
+
+
+
+
+.hero h1 {
+    font-size: thirty;
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.topbar nav a {
+    color: #242424;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 11px
+}
+
+.hero p {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #ddd;
+    margin: 0 0 24px;
+}
+
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 3px;
+    background: #7cc576;
+    color: white;
+    padding: 10px 24px;
+    text-decoration: none;
+    font-size: 12px;
+    cursor: pointer
+}
+
+.heading {
+    text-align: center;
+    margin-bottom: 28px
+}
+
+.section {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 34px 24px
+}
+
+.hero,
+.footer {
+    background: #111 url('/assets/img/hero-bg.png') center/cover;
+    color: #fff;
+    text-align: center
+}
+
+
+.heading h2 {
+    font-size: 21px;
+    text-transform: uppercase;
+    margin: 0 0 5px;
+    color: #222
+}
+
+.heading p {
+    font-size: 12px;
+    color: #888;
+    margin: 0
+}
+
+.two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: center
+}
+
+.two-col form {
+    border-radius: 6px;
+}
+
+.about img,
+.service>img {
+    width: 100%;
+    display: block;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+
+
+.about h3 {
+    font-size: 19px;
+    margin: 0 0 8px
+}
+
+.about p {
+    font-size: 13px
+}
+
+.service-item>span {
+    font-size: 24px;
+    color: #a64b48
+}
+
+.italic {
+    font-style: italic;
+    color: #666
+}
+
+.service {
+    gap: 26px;
+}
+
+#services {
+    background: #f2f1f1;
+    max-width: none;
+    padding-left: max(calc((100% - 1072px)/2), 24px);
+    padding-right: max(calc((100% - 1072px)/2), 24px);
+}
+
+.service img {
+    padding: 10px;
+    border: #cac8c8 solid 2px;
+    border-radius: 6px;
+}
+
+.service-item {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    margin: 20px 0
+}
+
+
+.about img {
+    padding: 10px;
+    border: #cac8c8 solid 2px;
+}
+
+.service-item h3 {
+    font-size: 16px;
+    margin: 0
+}
+
+.service-item p {
+    font-size: 12px;
+    color: #777;
+    margin: 2px 0
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    max-width: 900px;
+    margin: auto
+}
+
+.person img {
+    width: 100%;
+    height: 235px;
+    object-fit: cover;
+    object-position: top;
+    background: #eee;
+    border-radius: 6px;
+}
+
+.person h3 {
+    font-size: 15px;
+    margin: 8px 0 0
+}
+
+.person small {
+    color: #888;
+    text-transform: uppercase;
+    font-size: 10px
+}
+
+.person p {
+    font-size: 12px;
+    color: #666
+}
+
+.contact {
+    background: #f2f1f1;
+    max-width: none;
+    padding: 34px max(24px, 50% - 536px);
+}
+
+.details {
+    background: white;
+    padding: 8px 18px;
+    border-radius: 6px;
+
+}
+
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    font: inherit;
+    padding: 10px;
+    border: 1px solid #ddd
+}
+
+.details b {
+    color: #333
+}
+
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: white;
+    padding: 14px
+}
+
+.details p {
+    font-size: 12px;
+    color: #777
+}
+
+.fields {
+    gap: 12px
+}
+
+
+
+.contact form button {
+    align-self: center
+}
+
+.footer {
+    padding: 32px 20px 25px
+}
+
+.footer img {
+    height: 48px
+}
+
+
+
+.footer h2 {
+    font-size: 22px;
+    margin: 0
+}
+
+.footer p {
+    max-width: 480px;
+    margin: 12px auto 20px;
+    font-size: 12px
+}
+
+.footer small {
+    font-size: 11px
+}
+
+.up {
+    position: fixed;
+    right: 18px;
+    bottom: 18px;
+    background: #7cc576;
+    color: #fff;
+    border-radius: 3px;
+    text-decoration: none;
+    padding: 15px 15px;
+    font-size: 18px
+}
+
+@media (max-width: 700px) {
+    .topbar {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px;
+    }
+
+    .topbar nav {
+        width: 100%;
+        max-width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px 12px;
+    }
+
+    .topbar nav a {
+        font-size: 9px;
+    }
+
+    .hero {
+        min-height: 270px;
+    }
+
+    
+
+    .section {
+        padding: 28px 18px;
+    }
+
+    .two-col {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+    .hero h1 {
+        font-size: 24px;
+    }
+    .team-grid {
+        grid-template-columns: 1fr;
+        max-width: 340px;
+    }
+
+    .person img {
+        height: 300px;
+    }
+
+    .contact,
+    #services {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+
+    .fields {
+        grid-template-columns: 1fr;
+    }
+}
