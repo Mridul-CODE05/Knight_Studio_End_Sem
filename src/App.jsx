@@ -7,7 +7,7 @@ import Footer from './sections/Footer.jsx'
 
 function App() {
   return <>
-    <header className="topbar" id='topbar'>
+    <header className="topbar" id="topbar">
       <a className="brand" href="#home">
         <img src="/assets/img/logo.png"></img>
       </a>
